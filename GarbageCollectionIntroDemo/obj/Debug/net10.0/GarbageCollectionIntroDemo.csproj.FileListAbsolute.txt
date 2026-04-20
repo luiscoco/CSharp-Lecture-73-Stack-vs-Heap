@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\bin\Debug\net10.0\GarbageCollectionIntroDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\bin\Debug\net10.0\GarbageCollectionIntroDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\bin\Debug\net10.0\GarbageCollectionIntroDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\bin\Debug\net10.0\GarbageCollectionIntroDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\bin\Debug\net10.0\GarbageCollectionIntroDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\refint\GarbageCollectionIntroDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\GarbageCollectionIntroDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\GarbageCollectionIntroDemo\obj\Debug\net10.0\ref\GarbageCollectionIntroDemo.dll

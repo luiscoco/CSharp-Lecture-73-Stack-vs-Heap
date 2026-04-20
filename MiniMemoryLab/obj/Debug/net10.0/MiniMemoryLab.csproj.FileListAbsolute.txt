@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\bin\Debug\net10.0\MiniMemoryLab.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\bin\Debug\net10.0\MiniMemoryLab.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\bin\Debug\net10.0\MiniMemoryLab.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\bin\Debug\net10.0\MiniMemoryLab.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\bin\Debug\net10.0\MiniMemoryLab.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\refint\MiniMemoryLab.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\MiniMemoryLab.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\MiniMemoryLab\obj\Debug\net10.0\ref\MiniMemoryLab.dll

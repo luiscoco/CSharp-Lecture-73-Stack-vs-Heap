@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\bin\Debug\net10.0\ValueVsReferenceComparison.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\bin\Debug\net10.0\ValueVsReferenceComparison.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\bin\Debug\net10.0\ValueVsReferenceComparison.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\bin\Debug\net10.0\ValueVsReferenceComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\bin\Debug\net10.0\ValueVsReferenceComparison.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\refint\ValueVsReferenceComparison.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ValueVsReferenceComparison.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueVsReferenceComparison\obj\Debug\net10.0\ref\ValueVsReferenceComparison.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\bin\Debug\net10.0\ArrayHeapDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\bin\Debug\net10.0\ArrayHeapDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\bin\Debug\net10.0\ArrayHeapDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\bin\Debug\net10.0\ArrayHeapDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\bin\Debug\net10.0\ArrayHeapDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\refint\ArrayHeapDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ArrayHeapDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ArrayHeapDemo\obj\Debug\net10.0\ref\ArrayHeapDemo.dll

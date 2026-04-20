@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\bin\Debug\net10.0\SmallVsLargeMemoryDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\bin\Debug\net10.0\SmallVsLargeMemoryDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\bin\Debug\net10.0\SmallVsLargeMemoryDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\bin\Debug\net10.0\SmallVsLargeMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\bin\Debug\net10.0\SmallVsLargeMemoryDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\refint\SmallVsLargeMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\SmallVsLargeMemoryDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\SmallVsLargeMemoryDemo\obj\Debug\net10.0\ref\SmallVsLargeMemoryDemo.dll

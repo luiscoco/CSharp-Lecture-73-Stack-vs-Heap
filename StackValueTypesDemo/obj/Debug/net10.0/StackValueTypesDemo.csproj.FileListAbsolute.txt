@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\bin\Debug\net10.0\StackValueTypesDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\bin\Debug\net10.0\StackValueTypesDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\bin\Debug\net10.0\StackValueTypesDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\bin\Debug\net10.0\StackValueTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\bin\Debug\net10.0\StackValueTypesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\refint\StackValueTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\StackValueTypesDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackValueTypesDemo\obj\Debug\net10.0\ref\StackValueTypesDemo.dll

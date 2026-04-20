@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\bin\Debug\net10.0\StringMemoryDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\bin\Debug\net10.0\StringMemoryDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\bin\Debug\net10.0\StringMemoryDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\bin\Debug\net10.0\StringMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\bin\Debug\net10.0\StringMemoryDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\refint\StringMemoryDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\StringMemoryDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StringMemoryDemo\obj\Debug\net10.0\ref\StringMemoryDemo.dll

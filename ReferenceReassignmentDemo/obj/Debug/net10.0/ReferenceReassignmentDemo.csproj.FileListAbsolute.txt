@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\bin\Debug\net10.0\ReferenceReassignmentDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\bin\Debug\net10.0\ReferenceReassignmentDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\bin\Debug\net10.0\ReferenceReassignmentDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\bin\Debug\net10.0\ReferenceReassignmentDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\bin\Debug\net10.0\ReferenceReassignmentDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\refint\ReferenceReassignmentDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ReferenceReassignmentDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ReferenceReassignmentDemo\obj\Debug\net10.0\ref\ReferenceReassignmentDemo.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\bin\Debug\net10.0\StackFrameDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\bin\Debug\net10.0\StackFrameDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\bin\Debug\net10.0\StackFrameDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\bin\Debug\net10.0\StackFrameDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\bin\Debug\net10.0\StackFrameDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\refint\StackFrameDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\StackFrameDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\StackFrameDemo\obj\Debug\net10.0\ref\StackFrameDemo.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\bin\Debug\net10.0\HeapReferenceTypesDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\bin\Debug\net10.0\HeapReferenceTypesDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\bin\Debug\net10.0\HeapReferenceTypesDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\bin\Debug\net10.0\HeapReferenceTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\bin\Debug\net10.0\HeapReferenceTypesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\refint\HeapReferenceTypesDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\HeapReferenceTypesDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\HeapReferenceTypesDemo\obj\Debug\net10.0\ref\HeapReferenceTypesDemo.dll

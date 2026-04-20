@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\bin\Debug\net10.0\ValueTypeMethodDemo.exe
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\bin\Debug\net10.0\ValueTypeMethodDemo.deps.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\bin\Debug\net10.0\ValueTypeMethodDemo.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\bin\Debug\net10.0\ValueTypeMethodDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\bin\Debug\net10.0\ValueTypeMethodDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\refint\ValueTypeMethodDemo.dll
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.pdb
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ValueTypeMethodDemo.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 73 Stack vs Heap\ValueTypeMethodDemo\obj\Debug\net10.0\ref\ValueTypeMethodDemo.dll
